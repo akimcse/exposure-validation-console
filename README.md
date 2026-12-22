@@ -128,3 +128,7 @@ orchestrator/
   policy.py                 EASM 워크스페이스 고정
   trace.py                  외부 호출 추적 (활동 로그용)
 ```
+
+## 라이선스
+
+[MIT](LICENSE)
