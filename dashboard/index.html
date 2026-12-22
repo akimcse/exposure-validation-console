@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="dash-token" content="__DASH_TOKEN__">
+<title>외부 노출 검증 · EASM × Perception</title>
+<script src="/static/theme.js"></script>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-name">외부 노출 검증</span>
+    <span class="brand-sub">Defender EASM × Perception 웹 앱 모의침투</span>
+  </div>
+  <div class="top-right">
+    <span id="busyText" class="busy-text" role="status"></span>
+    <span id="connChip"></span>
+    <span id="envChip" class="env-chip"></span>
+  </div>
+  <div id="progress" class="progress" hidden></div>
+</header>
+<nav id="nav" class="nav" aria-label="주 메뉴"></nav>
+<main id="main">
+  <div id="msgbar"></div>
+  <div id="view"></div>
+</main>
+<aside id="flyout" class="flyout" hidden aria-label="상세 정보"></aside>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

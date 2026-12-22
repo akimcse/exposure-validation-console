@@ -1,0 +1,7 @@
+{
+  "tenant_id": "<EASM_TENANT_ID>",
+  "subscription_id": "<AZURE_SUBSCRIPTION_ID>",
+  "resource_group": "<EASM_RESOURCE_GROUP>",
+  "workspace_name": "<EASM_WORKSPACE_NAME>",
+  "region": "<EASM_REGION>"
+}

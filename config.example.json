@@ -1,0 +1,28 @@
+{
+  "easm": {
+    "tenant_id": "<EASM_TENANT_ID>",
+    "subscription_id": "<AZURE_SUBSCRIPTION_ID>",
+    "resource_group": "<EASM_RESOURCE_GROUP>",
+    "workspace_name": "<EASM_WORKSPACE_NAME>",
+    "region": "<EASM_REGION>",
+    "allowed_kinds": ["host", "page"],
+    "inventory_state": "confirmed"
+  },
+  "perception": {
+    "tenant_id": "<PERCEPTION_TENANT_ID>",
+    "subscription_id": "<AZURE_SUBSCRIPTION_ID_FOR_SIGN_IN>",
+    "mcp_url": "https://perception.microsoft.com/mcp",
+    "playbook_unique_name": "red-web-pentest",
+    "action_approval": "required",
+    "default_exclusions": [],
+    "max_sessions_per_run": 1
+  },
+  "authorization": {
+    "require_scope_match": true,
+    "authorized_domains": ["<your-approved-domain.example>"]
+  },
+  "storage": {
+    "registry_db": "outputs/registry.db",
+    "reports_dir": "outputs/reports"
+  }
+}

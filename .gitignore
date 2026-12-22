@@ -1,0 +1,18 @@
+# local environment (never commit)
+config.json
+config.*.json
+!config.example.json
+pinned_easm.json
+
+# runtime data: registries, audit logs, reports, exported CSVs
+outputs/
+*.db
+*.db-journal
+
+# python / editor
+__pycache__/
+*.pyc
+.venv/
+.env
+.vscode/
+.idea/
